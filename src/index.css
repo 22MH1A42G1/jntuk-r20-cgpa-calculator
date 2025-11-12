@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small UI tweaks */
+body { 
+    background: #f8fafc; 
+}
+
+.header { 
+    background: linear-gradient(90deg,#556ee6,#8f6df6); 
+    color: white; 
+}
+.tab-active { 
+    background: #111827; 
+    color: white; 
+}
